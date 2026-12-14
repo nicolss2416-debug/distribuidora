@@ -1,0 +1,17 @@
+DISTRIBUIDORA NICOL Y SOFIA - INICIO RAPIDO
+
+1) Necesitas PHP 8.2+ y Composer instalados (XAMPP + Composer).
+2) Haz doble clic en INICIAR.bat
+   (la primera vez instala todo solo y necesita internet; tarda unos minutos).
+3) Se abre http://127.0.0.1:8000 en el navegador.
+
+Usuario administrador: admin@nicolysofia.local | Clave: NicolSofia123!
+Usuario vendedor:      vendedor@nicolysofia.local | Clave: NicolSofia123!
+
+La base de datos es SQLite (database/database.sqlite), no hay que crear nada.
+Para detener el sistema cierra la ventana negra o presiona Ctrl+C.
+
+Si falla algo:
+- "No se encontro PHP/Composer": agrega C:\xampp\php al PATH de Windows / instala Composer.
+- "pdo_sqlite": en C:\xampp\php\php.ini quita el ; de extension=pdo_sqlite y extension=sqlite3.
+- "No space left on device": libera espacio en el disco (se necesitan ~300 MB).
